@@ -14,4 +14,4 @@ Microsoft.Network/virtualNetworks/サブネット/読み取り
 
 現在BlueXPからAzure NetApp Filesを管理している場合は、以前に作成した Microsoft Entra アプリケーションに関連付けられているカスタム ロールにこのアクセス許可を追加する必要があります。
 
-https://docs.netapp.com/us-en/bluexp-azure-netapp-files/task-set-up-azure-ad.html["Microsoft Entra アプリケーションを設定し、カスタム ロールの権限を表示する方法を学びます"] 。
+https://docs.netapp.com/us-en/bluexp-azure-netapp-files/task-set-up-azure-ad.html["Microsoft Entra アプリケーションを設定し、カスタム ロールの権限を表示する方法を説明します。"] 。

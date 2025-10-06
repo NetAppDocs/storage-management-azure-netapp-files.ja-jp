@@ -8,6 +8,6 @@
 
 新しいアプリケーション テンプレート サービスを使用すると、 Azure NetApp Filesのボリューム テンプレートを設定できます。容量プール、サイズ、プロトコル、ボリュームが存在する VNet とサブネットなど、特定のボリューム パラメーターがテンプレートに既に定義されているため、テンプレートを使用すると作業が簡単になります。パラメータがすでに事前定義されている場合は、次のボリューム パラメータにスキップできます。
 
-* https://docs.netapp.com/us-en/bluexp-remediation/concept-resource-templates.html["アプリケーション テンプレートと、それを自分の環境でどのように使用するかについて学習します。"^]
+* https://docs.netapp.com/us-en/bluexp-remediation/concept-resource-templates.html["アプリケーション テンプレートと、それを環境でどのように使用するかについて学習します。"^]
 * https://docs.netapp.com/us-en/bluexp-azure-netapp-files/task-create-volumes.html["テンプレートからAzure NetApp Filesボリュームを作成する方法を学びます"]
 

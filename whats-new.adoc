@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: whats-new.html 
 keywords: 'what"s new, features, new, release notes, bugs, limitations, known issues, enhancements, fixes, netapp console' 
-summary: NetAppコンソールのAzure NetApp Filesサポートの新機能について説明します。 
+summary: NetApp ConsoleでのAzure NetApp Filesサポートの新機能について説明します。 
 ---
 = 新着情報
 :hardbreaks:
@@ -14,7 +14,7 @@ summary: NetAppコンソールのAzure NetApp Filesサポートの新機能に�
 
 
 [role="lead"]
-NetAppコンソールのAzure NetApp Files の新機能について説明します。
+NetApp ConsoleでAzure NetApp Files の新機能を学習します。
 
 
 
@@ -22,13 +22,13 @@ NetAppコンソールのAzure NetApp Files の新機能について説明しま�
 
 
 
-=== BlueXPはNetAppコンソールになりました
+=== BlueXPはNetApp Consoleになりました
 
 BlueXP は、データ インフラストラクチャの管理における役割をより適切に反映するために、名前が変更され、再設計されました。
 
-NetAppコンソールは、オンプレミスとクラウド環境全体にわたるエンタープライズ グレードのストレージとデータ サービスの集中管理を提供し、リアルタイムの分析情報、ワークフローの高速化、管理の簡素化を実現します。
+NetApp Consoleは、オンプレミスとクラウド環境全体にわたるエンタープライズ グレードのストレージとデータ サービスの集中管理を提供し、リアルタイムの分析情報、ワークフローの高速化、管理の簡素化を実現します。
 
-変更内容の詳細については、 https://docs.netapp.com/us-en/bluexp-relnotes/index.html["NetAppコンソールのリリースノート"] 。
+変更内容の詳細については、 https://docs.netapp.com/us-en/bluexp-relnotes/index.html["NetApp Consoleのリリースノート"] 。
 
 
 
@@ -56,7 +56,7 @@ Microsoft.Network/virtualNetworks/サブネット/読み取り
 
 現在BlueXPからAzure NetApp Filesを管理している場合は、以前に作成した Microsoft Entra アプリケーションに関連付けられているカスタム ロールにこのアクセス許可を追加する必要があります。
 
-https://docs.netapp.com/us-en/bluexp-azure-netapp-files/task-set-up-azure-ad.html["Microsoft Entra アプリケーションを設定し、カスタム ロールの権限を表示する方法を学びます"] 。
+https://docs.netapp.com/us-en/bluexp-azure-netapp-files/task-set-up-azure-ad.html["Microsoft Entra アプリケーションを設定し、カスタム ロールの権限を表示する方法を説明します。"] 。
 
 
 

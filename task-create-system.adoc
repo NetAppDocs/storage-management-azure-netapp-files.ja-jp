@@ -2,9 +2,9 @@
 sidebar: sidebar 
 permalink: task-create-system.html 
 keywords: azure netapp files, create working environment, working environment, system, netapp console 
-summary: Microsoft Entra アプリケーションをセットアップした後、 NetAppコンソールでAzure NetApp Filesシステムを作成し、必要なボリュームの作成を開始できます。 
+summary: Microsoft Entra アプリケーションをセットアップした後、 NetApp ConsoleでAzure NetApp Filesシステムを作成し、必要なボリュームの作成を開始できます。 
 ---
-= NetAppコンソールでAzure NetApp Filesシステムを作成する
+= NetApp ConsoleでAzure NetApp Filesシステムを作成する
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
@@ -14,7 +14,7 @@ summary: Microsoft Entra アプリケーションをセットアップした後�
 
 
 [role="lead"]
-Microsoft Entra アプリケーションをセットアップし、 NetAppコンソールに資格情報を追加したら、 Azure NetApp Filesシステムを作成して、必要なボリュームの作成を開始できるようにします。
+Microsoft Entra アプリケーションを設定し、資格情報をNetApp Consoleに追加したら、 Azure NetApp Filesシステムを作成して、必要なボリュームの作成を開始できるようにします。
 
 .手順
 . システム ページから、*システムの追加* を選択します。

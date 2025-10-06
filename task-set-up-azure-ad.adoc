@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: task-set-up-azure-ad.html 
 keywords: azure netapp files, azure netapp files permissions, azure permissions, active directory, application, ad application, ad app, app, service principal 
-summary: NetAppコンソールには、Azure NetApp Files を設定および管理するための権限が必要です。  Microsoft Entra アプリケーションを作成して設定し、コンソールに必要な Azure 資格情報を取得することで、Azure アカウントに必要な権限を付与できます。 
+summary: NetApp Consoleには、Azure NetApp Files を設定および管理するための権限が必要です。  Microsoft Entra アプリケーションを作成して設定し、コンソールに必要な Azure 資格情報を取得することで、Azure アカウントに必要な権限を付与できます。 
 ---
 = Microsoft Entra アプリケーションをセットアップする
 :hardbreaks:
@@ -14,7 +14,7 @@ summary: NetAppコンソールには、Azure NetApp Files を設定および管�
 
 
 [role="lead"]
-NetAppコンソールには、Azure NetApp Files を設定および管理するための権限が必要です。  Microsoft Entra アプリケーションを作成して設定し、コンソールに必要な Azure 資格情報を取得することで、Azure アカウントに必要な権限を付与できます。
+NetApp Consoleには、Azure NetApp Files を設定および管理するための権限が必要です。  Microsoft Entra アプリケーションを作成して設定し、コンソールに必要な Azure 資格情報を取得することで、Azure アカウントに必要な権限を付与できます。
 
 
 
@@ -146,7 +146,7 @@ Azure NetApp Filesシステムを作成するときに、サービス プリン�
 . コンソールの左側のナビゲーションで、**管理** > **資格情報** を選択します。
 . *資格情報の追加*を選択し、ウィザードの手順に従います。
 +
-.. *資格情報の場所*: *Microsoft Azure > NetAppコンソール* を選択します。
+.. *資格情報の場所*: *Microsoft Azure > NetApp Console*を選択します。
 .. *資格情報の定義*: 必要な権限を付与する Microsoft Entra サービス プリンシパルに関する情報を入力します。
 +
 *** クライアントシークレット
@@ -157,7 +157,7 @@ Azure NetApp Filesシステムを作成するときに、サービス プリン�
 
 
 
-.. *確認*: 新しい資格情報の詳細を確認し、[*追加*] を選択します。
+.. *確認*: 新しい資格情報の詳細を確認し、*追加*を選択します。
 
 
 
