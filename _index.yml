@@ -1,0 +1,29 @@
+---
+indexpage:
+  title: Azure NetApp Files のドキュメント
+  summary: Azure NetApp Files は、コア ビジネス アプリケーション向けの Microsoft Azure ネイティブの高パフォーマンス
+    ファイル ストレージ サービスです。このドキュメントでは、 NetAppコンソールを使用してAzure NetApp Files を設定および管理する方法について説明します。
+  keywords: Azure NetApp Files, netapp console
+  lead: Azure NetApp Files は、コア ビジネス アプリケーション向けの Microsoft Azure ネイティブの高パフォーマンス ファイル
+    ストレージ サービスです。このドキュメントでは、 NetAppコンソールを使用してAzure NetApp Filesを設定および管理する方法について説明します。
+  tiles:
+  - title: 始めましょう
+    links:
+    - title: Azure NetApp Filesについて学ぶ
+      url: concept-azure-netapp-files.html
+    - title: クイック スタート
+      url: task-quick-start.html
+  - title: Azure NetApp Files を使用する
+    links:
+    - title: ボリュームの作成
+      url: task-create-volumes.html
+    - title: ボリュームを管理する
+      url: task-manage-volumes.html
+  - title: ブログとコミュニティ
+    links:
+    - title: NetAppコンソール
+      url: https://www.netapp.com/console
+    - title: NetAppデータサービス
+      url: https://www.netapp.com/data-services/
+    - title: NetAppコミュニティ
+      url: https://community.netapp.com/

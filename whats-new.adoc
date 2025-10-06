@@ -1,0 +1,121 @@
+---
+sidebar: sidebar 
+permalink: whats-new.html 
+keywords: 'what"s new, features, new, release notes, bugs, limitations, known issues, enhancements, fixes, netapp console' 
+summary: NetAppコンソールのAzure NetApp Filesサポートの新機能について説明します。 
+---
+= 新着情報
+:hardbreaks:
+:allow-uri-read: 
+:nofooter: 
+:icons: font
+:linkattrs: 
+:imagesdir: ./media/
+
+
+[role="lead"]
+NetAppコンソールのAzure NetApp Files の新機能について説明します。
+
+
+
+== 2025年10月6日
+
+
+
+=== BlueXPはNetAppコンソールになりました
+
+BlueXP は、データ インフラストラクチャの管理における役割をより適切に反映するために、名前が変更され、再設計されました。
+
+NetAppコンソールは、オンプレミスとクラウド環境全体にわたるエンタープライズ グレードのストレージとデータ サービスの集中管理を提供し、リアルタイムの分析情報、ワークフローの高速化、管理の簡素化を実現します。
+
+変更内容の詳細については、 https://docs.netapp.com/us-en/bluexp-relnotes/index.html["NetAppコンソールのリリースノート"] 。
+
+
+
+== 2025年1月13日
+
+
+
+=== BlueXPでネットワーク機能がサポートされるようになりました
+
+BlueXPからAzure NetApp Filesのボリュームを構成するときに、ネットワーク機能を指定できるようになりました。これは、ネイティブのAzure NetApp Filesで利用可能な機能と一致しています。
+
+
+
+== 2024年6月12日
+
+
+
+=== 新しい許可が必要です
+
+BlueXPからAzure NetApp Filesボリュームを管理するには、次の権限が必要になりました。
+
+Microsoft.Network/virtualNetworks/サブネット/読み取り
+
+仮想ネットワーク サブネットを読み取るには、この権限が必要です。
+
+現在BlueXPからAzure NetApp Filesを管理している場合は、以前に作成した Microsoft Entra アプリケーションに関連付けられているカスタム ロールにこのアクセス許可を追加する必要があります。
+
+https://docs.netapp.com/us-en/bluexp-azure-netapp-files/task-set-up-azure-ad.html["Microsoft Entra アプリケーションを設定し、カスタム ロールの権限を表示する方法を学びます"] 。
+
+
+
+== 2024年4月22日
+
+
+
+=== ボリュームテンプレートはサポートされなくなりました
+
+テンプレートからボリュームを作成することはできなくなりました。このアクションは、利用できなくなったBlueXP修復サービスに関連付けられていました。
+
+
+
+== 2021年4月11日
+
+
+
+=== ボリュームテンプレートのサポート
+
+新しいアプリケーション テンプレート サービスを使用すると、 Azure NetApp Filesのボリューム テンプレートを設定できます。容量プール、サイズ、プロトコル、ボリュームが存在する VNet とサブネットなど、特定のボリューム パラメーターがテンプレートに既に定義されているため、テンプレートを使用すると作業が簡単になります。パラメータがすでに事前定義されている場合は、次のボリューム パラメータにスキップできます。
+
+
+
+== 2021年3月8日
+
+
+
+=== サービスレベルを動的に変更
+
+ボリュームのサービス レベルを動的に変更して、ワークロードのニーズを満たし、コストを最適化できるようになりました。ボリュームは、ボリュームに影響を与えることなく、他の容量プールに移動されます。
+
+https://docs.netapp.com/us-en/bluexp-azure-netapp-files/task-manage-volumes.html#change-the-volumes-service-level["ボリュームのサービスレベルを変更する方法を学ぶ"] 。
+
+
+
+== 2020年8月3日
+
+
+
+=== Azure NetApp Files のセットアップと管理
+
+Cloud Manager から直接Azure NetApp Files を設定および管理します。  Azure NetApp Filesシステムを作成したら、次のタスクを実行できます。
+
+* NFS および SMB ボリュームを作成します。
+* 容量プールとボリュームスナップショットを管理する
++
+Cloud Manager を使用すると、ボリューム スナップショットを作成、削除、復元できます。新しい容量プールを作成し、そのサービス レベルを指定することもできます。
+
+* ボリュームのサイズを変更し、タグを管理してボリュームを編集します。
+
+
+Cloud Manager から直接Azure NetApp Files を作成および管理する機能は、以前のデータ移行機能に代わるものです。
+
+
+
+== 2020年4月5日
+
+
+
+=== Azure NetApp Filesへのデータ移行
+
+Cloud Manager から直接 NFS または SMB データをAzure NetApp Filesに移行できるようになりました。データ同期はBlueXP copy and syncによって実行されます。

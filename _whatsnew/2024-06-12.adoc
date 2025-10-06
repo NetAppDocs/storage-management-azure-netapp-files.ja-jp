@@ -1,0 +1,17 @@
+= 新しい許可が必要です
+:allow-uri-read: 
+
+
+
+
+=== 新しい許可が必要です
+
+BlueXPからAzure NetApp Filesボリュームを管理するには、次の権限が必要になりました。
+
+Microsoft.Network/virtualNetworks/サブネット/読み取り
+
+仮想ネットワーク サブネットを読み取るには、この権限が必要です。
+
+現在BlueXPからAzure NetApp Filesを管理している場合は、以前に作成した Microsoft Entra アプリケーションに関連付けられているカスタム ロールにこのアクセス許可を追加する必要があります。
+
+https://docs.netapp.com/us-en/bluexp-azure-netapp-files/task-set-up-azure-ad.html["Microsoft Entra アプリケーションを設定し、カスタム ロールの権限を表示する方法を学びます"] 。

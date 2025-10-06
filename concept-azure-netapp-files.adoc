@@ -1,0 +1,81 @@
+---
+sidebar: sidebar 
+permalink: concept-azure-netapp-files.html 
+keywords: azure netapp files, cost, price, features, azure netapp files features, anf, supported regions, azure regions, azure netapp files regions 
+summary: Azure NetApp Files を使用すると、企業はクラウド向けにリファクタリングする必要なく、パフォーマンスが重視され、待機時間が重視される、コアでビジネスクリティカルなアプリケーションを Azure に移行して実行できるようになります。 
+---
+= Azure NetApp Filesについて学ぶ
+:hardbreaks:
+:allow-uri-read: 
+:nofooter: 
+:icons: font
+:linkattrs: 
+:imagesdir: ./media/
+
+
+[role="lead"]
+Azure NetApp Files を使用すると、企業はクラウド向けにリファクタリングする必要なく、パフォーマンスが重視され、待機時間が重視される、コアでビジネスクリティカルなアプリケーションを Azure に移行して実行できるようになります。
+
+
+
+== 機能
+
+* 複数のプロトコルをサポートすることで、Linux と Windows の両方のアプリケーションの「リフト アンド シフト」を Azure でシームレスに実行できるようになります。
+* 複数のパフォーマンス層により、ワークロードのパフォーマンス要件に厳密に適合できます。
+* SAP HANA、GDPR、HIPAA などの主要な認定により、最も要求の厳しいワークロードを Azure に移行できます。
+
+
+
+
+=== NetAppコンソールの追加機能
+
+* NetAppコンソールから直接 NFS または SMB データをAzure NetApp Filesに移行します。データ移行はNetApp Copy and Sync によって実行されます。
++
+https://docs.netapp.com/us-en/bluexp-copy-sync/concept-cloud-sync.html["コピーと同期について詳しくはこちら"^]
+
+* NetApp Data Classification は、人工知能 (AI) を活用したテクノロジーを使用して、データのコンテキストを理解し、 Azure NetApp Filesアカウントに存在する機密データを識別するのに役立ちます。
++
+https://docs.netapp.com/us-en/bluexp-classification/concept-cloud-compliance.html["データ分類の詳細"^]
+
+
+
+
+
+== NetAppコンソール
+
+Azure NetApp Files は、 NetAppコンソールからアクセスできます。
+
+NetAppコンソールは、オンプレミスとクラウド環境全体にわたるエンタープライズ グレードのNetAppストレージとデータ サービスの集中管理を提供します。NetAppデータ サービスにアクセスして使用するには、コンソールが必要です。管理インターフェースとして、1 つのインターフェースから多数のストレージ リソースを管理できます。コンソール管理者は、企業内のすべてのシステムのストレージとサービスへのアクセスを制御できます。
+
+NetAppコンソールの使用を開始するためにライセンスやサブスクリプションは必要ありません。ストレージ システムまたはNetAppデータ サービスへの接続を確保するためにクラウドにコンソール エージェントを展開する必要がある場合にのみ料金が発生します。ただし、コンソールからアクセスできる一部のNetAppデータ サービスは、ライセンスまたはサブスクリプションベースです。
+
+詳細はこちらlink:https://docs.netapp.com/us-en/bluexp-setup-admin/concept-overview.html["NetAppコンソール"^]。
+
+
+
+== 料金
+
+https://azure.microsoft.com/pricing/details/netapp/["Azure NetApp Files の価格を見る"^]
+
+サブスクリプションと課金は、コンソールではなく、 Azure NetApp Filesサービスによって管理されます。
+
+
+
+== サポートされている地域
+
+https://bluexp.netapp.com/cloud-volumes-global-regions["サポートされている Azure リージョンを表示する"^]
+
+
+
+== 助けを得る
+
+Azure NetApp Filesに関連するテクニカル サポートの問題については、Azure ポータルを使用して Microsoft にサポート リクエストを記録してください。関連付けられている Microsoft サブスクリプションを選択し、*ストレージ* の下の * Azure NetApp Files* サービス名を選択します。  Microsoft サポート リクエストを作成するために必要な残りの情報を入力します。
+
+
+
+== 関連リンク
+
+* link:https://bluexp.netapp.com/azure-netapp-files["NetAppコンソールの Web サイト: Azure NetApp Files"^]
+* link:https://learn.microsoft.com/azure/azure-netapp-files/["Azure NetApp Files のドキュメント"^]
+* link:https://docs.netapp.com/us-en/bluexp-copy-sync/index.html["コピーと同期のドキュメント"^]
+

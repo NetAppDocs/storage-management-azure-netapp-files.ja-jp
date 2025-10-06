@@ -1,0 +1,27 @@
+---
+sidebar: sidebar 
+permalink: task-remove-system.html 
+keywords: remove azure netapp files, remove anf, remove working environment, system, netapp console 
+summary: NetAppコンソールからAzure NetApp Filesを削除する方法について説明します。  Azure NetApp Filesアカウントまたはボリュームは削除されません。  Azure NetApp Files はいつでもコンソールに再度追加できます。 
+---
+= NetAppコンソールからAzure NetApp Files を削除する
+:hardbreaks:
+:allow-uri-read: 
+:nofooter: 
+:icons: font
+:linkattrs: 
+:imagesdir: ./media/
+
+
+[role="lead"]
+NetAppコンソールからAzure NetApp Filesシステムを削除できます。  Azure NetApp Filesシステムを削除しても、 Azure NetApp Filesアカウント、容量プール、ボリュームは削除されません。  Azure NetApp Files はいつでもコンソールに再度追加できます。
+
+.手順
+. Azure NetApp Filesシステムを開きます。
+. ページの右上にある3つの点を選択します `...`次に、* Azure NetApp Files を削除*します。
+
+
+image:screenshot-remove-system.png["Azure NetApp Filesシステムを削除するオプションを示すスクリーンショット。"]
+
+. ポップアップ ダイアログで [*削除*] を選択して、システムを削除することを確認します。
+

@@ -1,0 +1,25 @@
+---
+sidebar: sidebar 
+permalink: task-quick-start.html 
+keywords: set up azure netapp files, quick start 
+summary: Microsoft Entra アプリケーションをセットアップし、システムを作成して、 Azure NetApp Filesの使用を開始します。 
+---
+= 開始ワークフロー
+:hardbreaks:
+:allow-uri-read: 
+:nofooter: 
+:icons: font
+:linkattrs: 
+:imagesdir: ./media/
+
+
+[role="lead"]
+Microsoft Entra アプリケーションをセットアップし、システムを作成して、 Azure NetApp Filesの使用を開始します。
+
+.image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-1.png["1"] link:task-set-up-azure-ad.html["Microsoft Entra アプリケーションをセットアップする"]
+[role="quick-margin-para"]
+Azure から、Microsoft Entra アプリケーションにアクセス許可を付与し、アプリケーション (クライアント) ID、ディレクトリ (テナント) ID、およびクライアント シークレットの値をコピーします。
+
+.image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-2.png["2"] link:task-create-system.html["Azure NetApp Filesシステムを作成する"]
+[role="quick-margin-para"]
+NetAppコンソールの [システム] ページで、*システムの追加* > *Microsoft Azure* > * Azure NetApp Files* を選択し、Active Directory アプリケーションの詳細を入力します。
