@@ -18,6 +18,7 @@ summary: システムをセットアップしたら、 Azure NetApp Filesアカ�
 
 
 
+[[create-volumes]]
 == ボリュームの作成
 
 新規または既存のAzure NetApp Filesアカウントで NFS または SMB ボリュームを作成できます。
@@ -72,6 +73,7 @@ image:screenshot-protocol-smb.png["SMB ボリュームを設定するために�
 
 
 
+[[mount-volumes]]
 == ボリュームをマウントする
 
 NetApp Console内からマウント手順にアクセスして、ボリュームをホストにマウントできます。

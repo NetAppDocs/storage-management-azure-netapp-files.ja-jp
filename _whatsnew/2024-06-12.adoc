@@ -4,6 +4,7 @@
 
 
 
+[[new-permission-required]]
 === 新しい許可が必要です
 
 BlueXPからAzure NetApp Filesボリュームを管理するには、次の権限が必要になりました。

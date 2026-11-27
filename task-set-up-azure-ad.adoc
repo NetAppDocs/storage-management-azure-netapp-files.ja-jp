@@ -18,6 +18,8 @@ NetApp Consoleには、Azure NetApp Files を設定および管理するため�
 
 
 
+[[step-1-create-the-application]]
+[[create-AD-application]]
 == ステップ1: アプリケーションを作成する
 
 コンソールがロールベースのアクセス制御に使用できる Microsoft Entra アプリケーションとサービス プリンシパルを作成します。
@@ -69,6 +71,7 @@ AD アプリケーションがセットアップされ、アプリケーショ�
 
 
 
+[[step-2-assign-the-app-to-a-role]]
 == ステップ2: アプリをロールに割り当てる
 
 サービス プリンシパルを Azure サブスクリプションにバインドし、必要なアクセス許可を持つカスタム ロールを割り当てる必要があります。
@@ -138,6 +141,7 @@ image:screenshot_anf_app_role.png["Azure ポータルの「ロールの割り当
 
 
 
+[[step-3-add-the-credentials-to-the-console]]
 == ステップ3: コンソールに資格情報を追加する
 
 Azure NetApp Filesシステムを作成するときに、サービス プリンシパルに関連付けられている資格情報を選択するように求められます。システムを作成する前に、これらの資格情報をコンソールに追加する必要があります。

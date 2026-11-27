@@ -18,10 +18,12 @@ NetApp ConsoleでAzure NetApp Files の新機能を学習します。
 
 
 
+[[06-october-2025]]
 == 2025年10月6日
 
 
 
+[[bluexp-is-now-netapp-console]]
 === BlueXPはNetApp Consoleになりました
 
 BlueXP は、データ インフラストラクチャの管理における役割をより適切に反映するために、名前が変更され、再設計されました。
@@ -32,20 +34,24 @@ NetApp Consoleは、オンプレミスとクラウド環境全体にわたるエ
 
 
 
+[[13-january-2025]]
 == 2025年1月13日
 
 
 
+[[network-features-now-supported-in-bluexp]]
 === BlueXPでネットワーク機能がサポートされるようになりました
 
 BlueXPからAzure NetApp Filesのボリュームを構成するときに、ネットワーク機能を指定できるようになりました。これは、ネイティブのAzure NetApp Filesで利用可能な機能と一致しています。
 
 
 
+[[12-june-2024]]
 == 2024年6月12日
 
 
 
+[[new-permission-required]]
 === 新しい許可が必要です
 
 BlueXPからAzure NetApp Filesボリュームを管理するには、次の権限が必要になりました。
@@ -60,30 +66,36 @@ https://docs.netapp.com/us-en/bluexp-azure-netapp-files/task-set-up-azure-ad.htm
 
 
 
+[[22-april-2024]]
 == 2024年4月22日
 
 
 
+[[volume-templates-no-longer-supported]]
 === ボリュームテンプレートはサポートされなくなりました
 
 テンプレートからボリュームを作成することはできなくなりました。このアクションは、利用できなくなったBlueXP修復サービスに関連付けられていました。
 
 
 
+[[11-april-2021]]
 == 2021年4月11日
 
 
 
+[[support-for-volume-templates]]
 === ボリュームテンプレートのサポート
 
 新しいアプリケーション テンプレート サービスを使用すると、 Azure NetApp Filesのボリューム テンプレートを設定できます。容量プール、サイズ、プロトコル、ボリュームが存在する VNet とサブネットなど、特定のボリューム パラメーターがテンプレートに既に定義されているため、テンプレートを使用すると作業が簡単になります。パラメータがすでに事前定義されている場合は、次のボリューム パラメータにスキップできます。
 
 
 
+[[8-march-2021]]
 == 2021年3月8日
 
 
 
+[[dynamically-change-service-levels]]
 === サービスレベルを動的に変更
 
 ボリュームのサービス レベルを動的に変更して、ワークロードのニーズを満たし、コストを最適化できるようになりました。ボリュームは、ボリュームに影響を与えることなく、他の容量プールに移動されます。
@@ -92,10 +104,12 @@ https://docs.netapp.com/us-en/bluexp-azure-netapp-files/task-manage-volumes.html
 
 
 
+[[3-august-2020]]
 == 2020年8月3日
 
 
 
+[[azure-netapp-files-set-up-and-management]]
 === Azure NetApp Files のセットアップと管理
 
 Cloud Manager から直接Azure NetApp Files を設定および管理します。  Azure NetApp Filesシステムを作成したら、次のタスクを実行できます。
@@ -112,10 +126,12 @@ Cloud Manager から直接Azure NetApp Files を作成および管理する機�
 
 
 
+[[5-april-2020]]
 == 2020年4月5日
 
 
 
+[[data-migration-to-azure-netapp-files]]
 === Azure NetApp Filesへのデータ移行
 
 Cloud Manager から直接 NFS または SMB データをAzure NetApp Filesに移行できるようになりました。データ同期はBlueXP copy and syncによって実行されます。
